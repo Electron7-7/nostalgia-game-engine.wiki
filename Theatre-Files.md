@@ -1,10 +1,3 @@
-## Index 
-- [What are Theatre Files?](#what-are-theatre-files)
-- [What's Cool About Them?](#whats-cool-about-them)
-  - [They Can be Sculpted to Fit Your Game](they-can-be-sculpted-to-fit-your-game)
-  - [They Can be Used With (Almost) Anything](they-can-be-used-with-almost-anything)
-----
-
 # What are Theatre Files?
 Nostalgia uses a lot of theatre-related terminology, mainly because I think it's funny, so Theatre/NostalgiaTheatre files are just my version of a "game scene" file. Similar to Godot's `.tscn` files, Theatre files are all written in plain-text and use an updated version of a custom syntax that I developed for [GraphX](https://github.com/Electron7-7), my first game engine. Nostalgia's Theatre files, however, are far more advanced, easier to work with, and use a custom lexer+parser combo that I developed from the ground up to fully replace GraphX' absolutely abhorrent excuse for a parser.
 
