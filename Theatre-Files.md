@@ -1,4 +1,5 @@
 # Introduction
+_Note: SublimeText syntax highlighting is available [here](https://github.com/Electron7-7/nostalgia-game-engine/blob/trunk/NostalgiaTheatre.sublime-syntax). I eventually want to make syntax highlighting for more IDEs; however, my SublimeText syntax file is just some RegEx and very simple pattern-matching push/pop logic so it shouldn't be too hard to translate it to your IDE of choice._
 ## What are Theatre Files?
 Nostalgia uses a lot of theatre-related terminology, mainly because I think it's funny, so Theatre/NostalgiaTheatre files are just my version of a "game scene" file. Similar to Godot's `.tscn` files, Theatre files are all written in plain-text and use an updated version of a custom syntax that I developed for [GraphX](https://github.com/Electron7-7), my first game engine. Nostalgia's Theatre files, however, are far more advanced, easier to work with, and use a custom lexer+parser combo that I developed from the ground up to fully replace GraphX' absolutely abhorrent excuse for a parser.
 
@@ -11,6 +12,6 @@ One of my other favourite properties of Theatre files is their *flexibility*. Du
 
 # Using Theatre Files
 ## Theatre File Syntax
-Theatre files follow a very simple syntax that's designed to be both easy on the eyes and the fingers. Eventually I'd like to develop a fully fledged editor that'll create these files for you, but because I knew that wasn't gonna be a priority, I tried to make the syntax as friendly as possible.
+Theatre files follow a very simple syntax that's designed to be both easy on the eyes and the fingers. Eventually I'd like to develop a fully fledged editor that'll create these files for you, but because I knew that wasn't gonna be a priority, I tried to make the syntax as friendly as possible. I've also included a [HelloWorld](https://github.com/Electron7-7/nostalgia-game-engine/blob/trunk/theatres/HelloWorld.nt) Theatre that is demonstrates every aspect of the syntax with plenty of comments to boot.
 
 #### Coming Soon...
