@@ -1,0 +1,16 @@
+## Index 
+- [What are Theatre Files?](#what-are-theatre-files)
+- [What's Cool About Them?](#whats-cool-about-them)
+  - [They Can be Sculpted to Fit Your Game](they-can-be-sculpted-to-fit-your-game)
+  - [They Can be Used With (Almost) Anything](they-can-be-used-with-almost-anything)
+----
+
+# What are Theatre Files?
+Nostalgia uses a lot of theatre-related terminology, mainly because I think it's funny, so Theatre/NostalgiaTheatre files are just my version of a "game scene" file. Similar to Godot's `.tscn` files, Theatre files are all written in plain-text and use an updated version of a custom syntax that I developed for [GraphX](https://github.com/Electron7-7), my first game engine. Nostalgia's Theatre files, however, are far more advanced, easier to work with, and use a custom lexer+parser combo that I developed from the ground up to fully replace GraphX' absolutely abhorrent excuse for a parser.
+
+# What's Cool About Them?
+### They Can be Sculpted to Fit Your Game
+One of my favourite properties of Theatre files is their *modularity*. Without changing any of the engine code, a game/application can register new enums and file data to the global `VariableRegistry` or new Thing-derived subclasses to the global `ThingFactory`. Whenever a Theatre file is loaded, the registry and factory are used to match variables from the file to actual data; this means that you can add new valid keywords to the NostalgiaTheatre syntax without needing to touch any of the engine's code.
+
+### They Can be Used With (Almost) Anything 
+One of my other favourite properties of Theatre files is their *flexibility*. Due to how Theatre data is handled, any game/application that runs on Nostalgia should be able to load *any* Theatre file without crashing (as long as you don't make custom engine-level changes that break compatibility with my version of Theatre files). If a keyword is used that doesn't exist in that game/application, it'll just be skipped, and in the case of invalid Thing types, they just won't be made. I'm hoping that this will result in any game made with Nostalgia to be easily mappable out of the box, kinda like how the original DOOM was. As a bonus, and a cool side-effect, this'll let you drag 'n' drop Theatre files from *any* Nostalgia game into *any* other Nostalgia game and... see what happens.
