@@ -5,4 +5,4 @@ Also, yes, the wiki's structure is based off of [ImGui's wiki](https://github.co
 # Features
 
 ### Theatres
-- [Theatre Files (And How to Use Them)](https://github.com/Electron7-7/nostalgia-game-engine/wiki/Theatre-Files)
+- [Theatre Files](https://github.com/Electron7-7/nostalgia-game-engine/wiki/Theatre-Files)
