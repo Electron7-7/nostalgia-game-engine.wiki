@@ -12,5 +12,5 @@ Also, yes, the wiki's structure is based off of [ImGui's wiki](https://github.co
 # Features
 
 ### Theatres
-- [Theatre Files]()
+- [Theatre Files](~Theatre Files)
 
