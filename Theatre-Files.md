@@ -12,6 +12,6 @@ One of my other favourite properties of Theatre files is their *flexibility*. Du
 
 # Using Theatre Files
 ## Theatre File Syntax
-Theatre files follow a very simple syntax that's designed to be both easy on the eyes and the fingers. Eventually I'd like to develop a fully fledged editor that'll create these files for you, but because I knew that wasn't gonna be a priority, I tried to make the syntax as friendly as possible. I've also included a [HelloWorld](https://github.com/Electron7-7/nostalgia-game-engine/blob/trunk/theatres/HelloWorld.nt) Theatre that is demonstrates every aspect of the syntax with plenty of comments to boot.
+Theatre files follow a very simple syntax that's designed to be both easy on the eyes and the fingers. Eventually I'd like to develop a fully fledged editor that'll create these files for you, but because I knew that wasn't gonna be a priority, I tried to make the syntax as friendly as possible. I've also included a [HelloWorld](https://github.com/Electron7-7/nostalgia-game-engine/blob/trunk/theatres/HelloWorld.nt) Theatre that demonstrates every aspect of the syntax with plenty of comments to boot.
 
 #### Coming Soon...
