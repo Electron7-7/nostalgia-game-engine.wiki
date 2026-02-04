@@ -3,9 +3,9 @@ Welcome to the Nostalgia Wiki! I'll try to keep this place updated as often as I
 Also, yes, the wiki's structure is based off of [ImGui's wiki](https://github.com/ocornut/imgui/wiki).
 
 # Documentation
-- [Code Reference]()
+- [Code Reference](wiki/Code-Reference)
 
 # Features
 
 ### Theatres
-- [Theatre Files](https://github.com/Electron7-7/nostalgia-game-engine/wiki/Theatre-Files)
+- [Theatre Files](wiki/Theatre-Files)
