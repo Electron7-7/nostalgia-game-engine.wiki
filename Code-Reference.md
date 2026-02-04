@@ -1,6 +1,6 @@
 ## Things
-- [Thing](docs/things/thing.md)
-  - [Resource](docs/things/resource.md)
+- [Thing](/docs/things/thing.md)
+  - [Resource](/docs/things/resource.md)
     - [Font]()
     - [Mesh]()
     - [Texture]()
