@@ -2,12 +2,6 @@ Welcome to the Nostalgia Wiki! I'll try to keep this place updated as often as I
 
 Also, yes, the wiki's structure is based off of [ImGui's wiki](https://github.com/ocornut/imgui/wiki).
 
-# Index
-- [General](#general)
-  - [Documentation](#documentation)
-- [Features](#Features)
-  - [Theatre Files](#theatre-files)
-
 # General
 ### Documentation
 - [Things Reference](../blob/trunk/docs/things_reference.md)
