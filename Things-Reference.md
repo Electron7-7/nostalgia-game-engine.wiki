@@ -1,4 +1,4 @@
-[return to the wiki](/wiki/Home)
+[return to the wiki](wiki/Home)
 # Index
 - [Thing](thing.md)
     - [Resource](resource.md)
