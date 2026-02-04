@@ -1,49 +1,25 @@
 # Things Reference
-<details><summary><a href="thing.md">Thing</a></summary>
-<ul>
-  <details><summary><a href="resource.md">Resource</a></summary>
-  <ul>
-    <a href="font.md">Font</a><br>
-    <a href="mesh.md">Mesh</a><br>
-    <a href="texture.md">Texture</a><br>
-    <a href="material.md">Material</a><br>
-  </ul>
-  </details>
-  <details><summary><a href="thinker.md">Thinker</a></summary>
-  <ul>
-    <a href="viewport.md">Viewport</a><br>
-    <details><summary><a href="actor_3d.md">Actor3D</a></summary>
-    <ul>
-      <a href="nostalgia_player_3d.md">NostalgiaPlayer3D</a><br>
-      <a href="camera_3d.md">Camera3D</a><br>
-      <a href="collider_3d.md">Collider3D</a><br>
-      <details><summary><a href="visual_3d.md">Visual3D</a></summary>
-      <ul>
-        <a href="mesh_instance_3d.md">MeshInstance3D</a><br>
-        <details><summary><a href="light_3d.md">Light3D</a></summary>
-        <ul>
-          <a href="point_light_3d.md">PointLight3D</a><br>
-          <a href="spot_light_3d.md">SpotLight3D</a><br>
-          <a href="directional_light_3d.md">DirectionalLight3D</a><br>
-        </ul>
-        </details>
-      </ul>
-      </details>
-    </ul>
-    </details>
-    <details><summary><a href="actor_2d.md">Actor2D</a></summary>
-    <ul>
-      <a href="camera_2d.md">Camera2D</a><br>
-      <details><summary><a href="visual_2d.md">Visual2D</a></summary>
-      <ul>
-        <a href="sprite_2d.md">Sprite2D</a><br>
-        <a href="text_2d.md">Text2D</a><br>
-        <a href="mesh_instance_2d.md">MeshInstance2D</a><br>
-      </ul>
-      </details>
-    </ul>
-    </details>
-  </ul>
-  </details>
-</ul>
-</details>
+• [Thing](thing.md)<br>
+&emsp;• [Resource](resource.md)<br>
+&emsp;&emsp;• [Font](font.md)<br>
+&emsp;&emsp;• [Mesh](mesh.md)<br>
+&emsp;&emsp;• [Texture](texture.md)<br>
+&emsp;&emsp;• [Material](material.md)<br>
+&emsp;• [Thinker](thinker.md)<br>
+&emsp;&emsp;• [Viewport](viewport.md)<br>
+&emsp;&emsp;• [Actor3D](actor_3d.md)<br>
+&emsp;&emsp;&emsp;• [NostalgiaPlayer3D](nostalgia_player_3d.md)<br>
+&emsp;&emsp;&emsp;• [Camera3D](camera_3d.md)<br>
+&emsp;&emsp;&emsp;• [Collider3D](collider_3d.md)<br>
+&emsp;&emsp;&emsp;• [Visual3D](visual_3d.md)<br>
+&emsp;&emsp;&emsp;&emsp;• [MeshInstance3D](mesh_instance_3d.md)<br>
+&emsp;&emsp;&emsp;&emsp;• [Light3D](light_3d.md)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;• [PointLight3D](point_light_3d.md)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;• [SpotLight3D](spot_light_3d.md)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;• [DirectionalLight3D](directional_light_3d.md)<br>
+&emsp;&emsp;• [Actor2D](actor_2d.md)<br>
+&emsp;&emsp;&emsp;• [Camera2D](camera_2d.md)<br>
+&emsp;&emsp;&emsp;• [Visual2D](visual_2d.md)<br>
+&emsp;&emsp;&emsp;&emsp;• [Sprite2D](sprite_2d.md)<br>
+&emsp;&emsp;&emsp;&emsp;• [Text2D](text_2d.md)<br>
+&emsp;&emsp;&emsp;&emsp;• [MeshInstance2D](mesh_instance_2d.md)<br>
