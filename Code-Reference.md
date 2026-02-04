@@ -5,7 +5,7 @@
     - [Mesh]()
     - [Texture]()
     - [Material]()
-  - [Thinker](docs/things/thinker.md)
+  - [Thinker](/docs/things/thinker.md)
     - [Viewport]()
     - [Actor3D]()
       - [Visual3D]()
