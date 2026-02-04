@@ -9,6 +9,6 @@ Also, yes, the wiki's structure is based off of [ImGui's wiki](https://github.co
 - Coming Soon...
 
 # Features
-### Theatre Files
-- [Theatre File Explanation](../blob/trunk/docs/theatre_files.md)
+### Theatres and Theatre Files
+- [Theatre Files](Theatre-Files)
 - [Theatre File Parser]()
