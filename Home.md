@@ -4,8 +4,8 @@ Also, yes, the wiki's structure is based off of [ImGui's wiki](https://github.co
 
 # General
 ### Documentation
-- [Things Reference](../../blob/trunk/docs/things_reference.md)
-- [Managers Reference](../../blob/trunk/docs/manager_system.md)
+- [Things Reference](../blob/trunk/docs/things_reference.md)
+- [Managers Reference](../blob/trunk/docs/manager_system.md)
 
 # Guides / Features
 ### How Theatres Work
