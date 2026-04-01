@@ -1,14 +1,13 @@
-Welcome to the Nostalgia Wiki! I'll try to keep this place updated as often as I can with as much information as possible. If this project starts picking up traction sometime in the future I'll probably open the wiki up to contribtions.
+Welcome to the Nostalgia Wiki! I'll try to keep this place updated as often as I can with as much information as possible. If this project starts picking up traction sometime in the future I'll probably open the wiki up to contributions.
 
 Also, yes, the wiki's structure is based off of [ImGui's wiki](https://github.com/ocornut/imgui/wiki).
 
 # General
 ### Documentation
-- [Things Reference](../blob/trunk/docs/things_reference.md)
-- [Manager System](../blob/trunk/docs/manager_system.md)
-- Coming Soon...
+- [Things Reference](../../blob/trunk/docs/things_reference.md)
+- [Managers Reference](../../blob/trunk/docs/manager_system.md)
 
-# Features
-### Theatres and Theatre Files
+# Guides / Features
+### How Theatres Work
 - [Theatre Files](Theatre-Files)
 - [Theatre File Parser]()
